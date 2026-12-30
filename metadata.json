@@ -1,0 +1,6 @@
+{
+  "name": "AgroMaxx: Smart Crop Recommendation & Market Insights",
+  "description": "Smart agriculture dashboard with Random Forest crop recommendation, crop library, weather dashboard, mandi prices, market comparison, fertilizer guide, offline farming assistant, cart & transactions, and admin tools in English, Hindi, and Marathi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
