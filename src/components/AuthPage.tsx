@@ -167,6 +167,14 @@ export function AuthPage({
       return;
     }
 
+    // Demo-only admin login for static hosting (GitHub Pages has no server).
+    // These credentials are public and are NOT secure authentication.
+    if (adminUsername.trim() === "shubham" && adminPassword === "shubham") {
+      setAdminPassword("");
+      onAuthSuccess({ username: "shubham", role: "admin" });
+      return;
+    }
+
     const endpoint = canClaimInitialSetup ? "/api/admin/setup" : "/api/admin/login";
 
     setAdminLoading(true);
